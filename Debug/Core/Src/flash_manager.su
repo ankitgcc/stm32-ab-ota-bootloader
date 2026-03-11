@@ -1,0 +1,8 @@
+../Core/Src/flash_manager.c:15:13:uart_print	16	static
+../Core/Src/flash_manager.c:20:5:flash_erase_pages	32	static
+../Core/Src/flash_manager.c:36:5:flash_write_buffer	192	static
+../Core/Src/flash_manager.c:101:6:flash_read_buffer	24	static
+../Core/Src/flash_manager.c:107:5:flash_erase_slot	96	static
+../Core/Src/flash_manager.c:141:10:crc32_update	32	static
+../Core/Src/flash_manager.c:157:10:flash_calculate_crc32	24	static
+../Core/Src/flash_manager.c:167:5:flash_verify_slot_crc	152	static

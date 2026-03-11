@@ -1,0 +1,9 @@
+../Core/Src/network_manager.c:23:13:uart_print	16	static
+../Core/Src/network_manager.c:28:6:dhcp_assign_ip	8	static
+../Core/Src/network_manager.c:42:5:network_init	40	static
+../Core/Src/network_manager.c:80:5:network_wait_for_link	24	static
+../Core/Src/network_manager.c:104:5:network_dhcp_init	16	static
+../Core/Src/network_manager.c:142:6:network_dhcp_run	8	static
+../Core/Src/network_manager.c:147:5:network_is_ready	4	static
+../Core/Src/network_manager.c:152:6:network_get_info	16	static
+../Core/Src/network_manager.c:159:6:network_print_status	128	static

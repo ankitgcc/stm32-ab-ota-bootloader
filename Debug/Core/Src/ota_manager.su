@@ -1,0 +1,6 @@
+../Drivers/CMSIS/Include/core_cm3.h:1762:34:__NVIC_SystemReset	4	static,ignoring_inline_asm
+../Core/Src/ota_manager.c:419:13:uart_print	16	static
+../Core/Src/ota_manager.c:424:16:find_header_end	24	static
+../Core/Src/ota_manager.c:437:5:ota_perform_update	312	static
+../Core/Src/ota_manager.c:523:5:ota_download_firmware	664	static
+../Core/Src/ota_manager.c:866:5:ota_finalize_update	80	static

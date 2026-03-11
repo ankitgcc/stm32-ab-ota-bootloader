@@ -1,0 +1,15 @@
+../Core/Src/metadata_manager.c:16:13:uart_print	16	static
+../Core/Src/metadata_manager.c:21:5:metadata_init	176	static
+../Core/Src/metadata_manager.c:40:5:metadata_read	24	static
+../Core/Src/metadata_manager.c:50:5:metadata_write	32	static
+../Core/Src/metadata_manager.c:83:5:metadata_get_slot	184	static
+../Core/Src/metadata_manager.c:99:5:metadata_update_slot	184	static
+../Core/Src/metadata_manager.c:115:5:metadata_set_active_slot	184	static
+../Core/Src/metadata_manager.c:127:9:metadata_get_active_slot	176	static
+../Core/Src/metadata_manager.c:136:5:metadata_increment_boot_count	184	static
+../Core/Src/metadata_manager.c:152:5:metadata_mark_slot_valid	184	static
+../Core/Src/metadata_manager.c:172:5:metadata_mark_slot_invalid	184	static
+../Core/Src/metadata_manager.c:188:5:metadata_mark_slot_testing	184	static
+../Core/Src/metadata_manager.c:206:5:metadata_is_initialized	176	static
+../Core/Src/metadata_manager.c:215:5:metadata_factory_reset	176	static
+../Core/Src/metadata_manager.c:243:6:metadata_print_status	304	static

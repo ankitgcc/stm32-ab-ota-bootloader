@@ -1,0 +1,6 @@
+../Core/WIZNET/W5500/wiznet_port.c:14:7:wizchip_select	8	static
+../Core/WIZNET/W5500/wiznet_port.c:18:7:wizchip_deselect	8	static
+../Core/WIZNET/W5500/wiznet_port.c:22:7:wizchip_write	16	static
+../Core/WIZNET/W5500/wiznet_port.c:26:9:wizchip_read	16	static
+../Core/WIZNET/W5500/wiznet_port.c:32:6:wizchip_read_burst	16	static
+../Core/WIZNET/W5500/wiznet_port.c:36:6:wizchip_write_burst	16	static

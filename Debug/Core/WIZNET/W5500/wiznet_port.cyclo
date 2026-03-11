@@ -1,0 +1,6 @@
+../Core/WIZNET/W5500/wiznet_port.c:14:7:wizchip_select	1
+../Core/WIZNET/W5500/wiznet_port.c:18:7:wizchip_deselect	1
+../Core/WIZNET/W5500/wiznet_port.c:22:7:wizchip_write	1
+../Core/WIZNET/W5500/wiznet_port.c:26:9:wizchip_read	1
+../Core/WIZNET/W5500/wiznet_port.c:32:6:wizchip_read_burst	1
+../Core/WIZNET/W5500/wiznet_port.c:36:6:wizchip_write_burst	1

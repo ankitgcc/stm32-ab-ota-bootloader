@@ -1,0 +1,8 @@
+../Core/Src/boot_manager.c:20:13:uart_print	16	static
+../Core/Src/boot_manager.c:26:12:is_slot_empty	24	static
+../Core/Src/boot_manager.c:89:6:boot_manager_run	144	static
+../Core/Src/boot_manager.c:142:9:boot_manager_select_slot	184	static
+../Core/Src/boot_manager.c:181:5:boot_manager_validate_slot	192	static
+../Core/Src/boot_manager.c:221:5:boot_manager_check_vector_table	24	static
+../Core/Src/boot_manager.c:247:6:boot_manager_jump_to_app	104	static,ignoring_inline_asm
+../Core/Src/boot_manager.c:298:6:boot_manager_handle_boot_failure	256	static
